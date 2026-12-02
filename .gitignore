@@ -1,0 +1,40 @@
+# Antigravity / AI assistant & local scratch files
+.gemini/
+.antigravity/
+.agents/
+GEMINI.md
+AGENTS.md
+.claude/
+.cursor/
+.codex/
+scratch/
+*.scratch.*
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Backups, logs, and local release archives
+*.bak
+*.orig
+*.tmp
+*.temp
+*.log
+*.zip
+*.tar.gz
+.release/
+
+# Local test / SavedVariables dumps
+SavedVariables/
+WTF/

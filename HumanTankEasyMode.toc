@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: |cffc79c6eHuman Tank:|r |cff00ff96Easy Mode|r
+## Notes: All-in-one Human Protection Warrior Tank suite for WoW: Forever (True 1-Button Brain-Off Mode, Gamepad Mode, Live Talent Tree Overlay & Auditor, Tank Threat Meter, Mining & Blacksmithing Helper, Loot Compare + 1-Click Equip, Legacy Tree, Auto-Trainer & Compat Manager).
+## Author: Antigravity
+## Version: 1.10.0
+## SavedVariables: HumanTankEasyModeDB
+## SavedVariablesPerCharacter: HumanTankEasyModeCharDB
+## IconTexture: Interface\Icons\Ability_Warrior_DefensiveStance
+## Category: Combat
+## AddonCompartmentFunc: HumanTankEasyMode_OnCompartmentClick
+
+Core.lua
+Data.lua
+QoL.lua
+OneButtonCombat.lua
+ThreatMeter.lua
+LootCompare.lua
+TalentHelper.lua
+TrainerHelper.lua
+Professions.lua
+Compat.lua
+GUI.lua
+Wizard.lua
